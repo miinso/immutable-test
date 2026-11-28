@@ -1,0 +1,16 @@
+name: Release
+on:
+  push:
+    tags:
+      - "v*.*.*"
+permissions:
+  id-token: write
+  attestations: write
+  contents: write
+jobs:
+  release:
+    uses: bazel-contrib/.github/.github/workflows/release_ruleset.yaml@v7.7.0
+    with:
+      prerelease: false
+      release_files: immutable_test-*.tar.gz
+      tag_name: ${{ github.ref_name }}

@@ -1,0 +1,5 @@
+# one trivial test so the default `bazel test //...` of the release workflow has a target
+sh_test(
+    name = "noop_test",
+    srcs = ["noop_test.sh"],
+)
