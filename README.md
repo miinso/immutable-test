@@ -84,3 +84,4 @@ wasm_cc_binary(name = "hello_wasm", cc_target = ":hello_cc")
 ```
 
 See [examples/](https://github.com/miinso/rules_fortran/tree/master/examples) for BLAS/LAPACK, OpenMP+wasm, and more.
+<!-- b -->
